@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there 👋, I'm Miguel Mota!
 
-<!--
-**MiguelMMota/MiguelMMota** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm a huge fan of web3 (dev + security), Python, data science from Portugal 🇵🇹. I love building cool stuff. When I'm off the grid and out of debug mode, you'll see me reading a good book 📖, playing tennis 🎾, or spending time with my family 👨‍👩‍👧‍👦.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Read more about me on [my website](https://miguelmmota.github.io/).
+
+### Currently working on:
+🤝 [TrustMe](https://github.com/MiguelMMota/trust-me-dapp) offers a decentralised solution to let you manage decision-making and feedback fairly and transparently.
+
+### Past Projects
+✍️ [Article Generation](https://factory.rhumba.ai/) **(acquired)** boosts your website's traffic with SEO-optimized content tailored to your chosen keywords.
+
+<!-- ### Github Stats 📊
+[![Miguel's github stats](https://github-readme-stats.vercel.app/api?username=MiguelMMota)](https://github.com/anuraghazra/github-readme-stats) -->
+
+### How to reach out to me
+- Send me a message on [𝕏](https://x.com/MotaMMiguel)
+- Email: miguelmmota.contacts@gmail.com
