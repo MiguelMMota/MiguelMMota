@@ -1,7 +1,7 @@
 ## Hi there 👋, I'm Miguel Mota!
 
 
-I'm a huge fan of web3 (dev + security), Python, and data science from Portugal 🇵🇹. I love building cool stuff! When I'm off the grid and out of debug mode, you'll see me reading a good book 📖, playing tennis 🎾, or spending time with my family 👨‍👩‍👧‍👦.
+Data science and ML enthusiast from Portugal 🇵🇹. I love building cool stuff! When I'm off the grid and out of debug mode, you'll see me reading a good book 📖, playing tennis 🎾, or spending time with my family 👨‍👩‍👧‍👦.
 
 Read more about me on [my website](https://miguelmmota.github.io/).
 
